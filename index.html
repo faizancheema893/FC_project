@@ -2,6 +2,12 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Faizan Cheema — Selected Projects</title>
+<link rel="icon" type="image/png" href="https://faizancheema.vercel.app/logo.png">
+<link rel="apple-touch-icon" href="https://faizancheema.vercel.app/logo.png">
+<meta name="theme-color" content="#05070d">
+<meta property="og:title" content="Faizan Cheema — Selected Projects">
+<meta property="og:description" content="35 live projects — WordPress, Shopify and full-stack web applications.">
+<meta property="og:image" content="https://faizancheema.vercel.app/logo.png">
 <meta name="description" content="All live projects by Faizan Cheema — WordPress & Shopify Developer and Full-Stack Engineer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -125,12 +131,59 @@ footer{max-width:1220px;margin:0 auto;display:flex;justify-content:space-between
 #toTop.show{opacity:1;pointer-events:auto;transform:none}
 .magnetic{will-change:transform}
 .hero .profile-card img{will-change:transform}
+
+.logo-img{width:52px;height:52px;object-fit:contain;filter:drop-shadow(0 10px 24px rgba(124,93,250,.45));transition:transform .35s}
+.logo:hover .logo-img{transform:rotate(-6deg) scale(1.08)}
+.loader-logo{width:92px;height:92px;object-fit:contain;margin:0 auto 20px;display:block;animation:loaderPulse 1.1s ease-in-out infinite;filter:drop-shadow(0 22px 50px rgba(124,93,250,.55))}
+.foot-brand{display:inline-flex;align-items:center;gap:10px}
+.foot-brand img{width:34px;height:34px;object-fit:contain}
+/* --- fully responsive --- */
+img{max-width:100%}
+@media(max-width:1100px){.grid{grid-template-columns:1fr 1fr}.hero{gap:32px}}
+@media(max-width:900px){
+ .hero{min-height:auto;padding:118px 20px 46px}
+ .profile-card{width:min(320px,86vw)}
+ .h-head{padding:64px 20px 4px}
+ .fcard{width:min(460px,86vw)}
+ .visual{height:205px}
+ .cta{margin-inline:20px}
+}
+@media(max-width:640px){
+ nav{padding:12px 16px}.logo-img{width:44px;height:44px}.logo{font-size:15px}.nav-cta{padding:9px 14px;font-size:13px}
+ .hero{padding:104px 18px 40px;gap:30px}
+ h1{font-size:clamp(40px,12.5vw,56px)}
+ .hero p{font-size:16px}
+ .actions .btn{flex:1;justify-content:center;padding:14px 16px}
+ .stats{gap:20px;margin-top:34px}.stat b{font-size:24px}
+ .float-badge{font-size:11px;padding:8px 11px}
+ .grid{grid-template-columns:1fr}
+ .all{padding:30px 18px 24px}
+ .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filter{flex:none}
+ .fcard-inner,.card-inner{padding:22px}
+ .visual{height:180px}.card .visual{height:145px}
+ .browser{left:16px;right:16px;top:26px}
+ h3{font-size:23px}.card h3{font-size:20px}
+ .marquee-track{font-size:17px}
+ .cta{padding:34px 20px;margin-inline:18px}
+ footer{padding:30px 18px 96px}
+ #toTop{right:16px;bottom:16px;width:48px;height:48px}
+}
+@media(max-width:380px){
+ h1{font-size:38px}.eyebrow{font-size:10.5px;padding:7px 11px}
+ .stats{gap:15px}.stat b{font-size:21px}.stat span{font-size:10px}
+ .profile-card{padding:10px;border-radius:24px}
+ .fcard{width:88vw}.tags{gap:6px}.tag{font-size:11px;padding:6px 9px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .hero{min-height:auto;padding-top:96px}
+ .profile-card img{aspect-ratio:4/3}
+}
 </style></head>
 <body>
-<div id="preloader"><div class="loader"><div class="loader-mark">FC</div><div class="loader-bar"><i id="loaderFill"></i></div><p>Loading Projects</p></div></div>
+<div id="preloader"><div class="loader"><img class="loader-logo" src="https://faizancheema.vercel.app/logo.png" alt="Faizan Cheema Logo"><div class="loader-bar"><i id="loaderFill"></i></div><p>Loading Projects</p></div></div>
 <div class="cursor"></div><div class="cursor-ring"></div>
 <div id="progress"></div><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div><div class="gridbg"></div>
-<nav><div class="logo"><div class="logo-mark">FC</div><div>Faizan Cheema<small>Selected Projects</small></div></div><a class="nav-cta" href="mailto:faizyjutt11@gmail.com">Let's Talk ↗</a></nav>
+<nav><div class="logo"><img class="logo-img" src="https://faizancheema.vercel.app/logo.png" alt="Faizan Cheema Logo"><div>Faizan Cheema<small>Selected Projects</small></div></div><a class="nav-cta" href="mailto:faizyjutt11@gmail.com">Let's Talk ↗</a></nav>
 <main>
 <section class="hero">
 <div>
@@ -164,7 +217,7 @@ footer{max-width:1220px;margin:0 auto;display:flex;justify-content:space-between
 <div class="cta reveal"><h2>Have a project in mind?</h2><p>Shopify store, WordPress website or a full-stack web app — let's build something that looks this good and works even better.</p><a class="btn btn-p" href="mailto:faizyjutt11@gmail.com">faizyjutt11@gmail.com ↗</a></div>
 </section>
 </main><button id="toTop" aria-label="Back to top">↑</button>
-<footer><span>© Faizan Cheema — Built with pride, running live.</span><span>WordPress · Shopify / WooCommerce · React · Next.js · MERN</span></footer>
+<footer><span class="foot-brand"><img src="https://faizancheema.vercel.app/logo.png" alt="Faizan Cheema Logo">© Faizan Cheema — Built with pride, running live.</span><span>WordPress · Shopify / WooCommerce · React · Next.js · MERN</span></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
