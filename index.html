@@ -191,6 +191,19 @@ img{max-width:100%}
 .social:hover span{transform:translate(2px,-2px)}
 .foot-socials{margin-top:0;justify-content:flex-end}
 @media(max-width:640px){.foot-socials{justify-content:flex-start}.social{font-size:12px;padding:8px 12px}}
+
+@media(max-width:900px){
+ .profile{order:0;margin-top:6px}
+ .profile-card{transform:none!important}
+ .fb1{top:-14px;left:2px}.fb2{bottom:64px;right:2px}
+}
+@media(max-width:640px){
+ .hero{padding-top:96px}
+ .profile-card{width:min(300px,88vw)}
+ .profile-meta b{font-size:15px}
+ .profile-meta span{font-size:11.5px}
+ .badge{font-size:10px;padding:6px 8px}
+}
 </style></head>
 <body>
 <div id="preloader"><div class="loader"><img class="loader-logo" src="https://faizancheema.vercel.app/logo.png" alt="Faizan Cheema Logo"><div class="loader-bar"><i id="loaderFill"></i></div><p>Loading Projects</p></div></div>
@@ -259,7 +272,7 @@ gsap.registerPlugin(ScrollTrigger);
 gsap.from('h1 .inner',{yPercent:115,duration:1.1,stagger:.14,ease:'power4.out',delay:.15});
 gsap.from('.fade',{y:34,opacity:0,duration:.95,stagger:.13,ease:'power3.out',delay:.45});
 gsap.from('.profile-card',{y:70,opacity:0,rotate:7,duration:1.15,ease:'power3.out',delay:.35});
-gsap.to('.profile-card',{y:-46,rotate:-2.5,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}});
+if(innerWidth>900){gsap.to('.profile-card',{y:-46,rotate:-2.5,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}})}
 gsap.to('.orb1',{y:340,x:130,ease:'none',scrollTrigger:{start:0,end:'max',scrub:1.4}});
 gsap.to('.orb2',{y:-300,x:-110,ease:'none',scrollTrigger:{start:0,end:'max',scrub:1.4}});
 gsap.to('.orb3',{y:-380,ease:'none',scrollTrigger:{start:0,end:'max',scrub:1.4}});
